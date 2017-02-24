@@ -3,10 +3,12 @@ Football is abundant with statistics to leverage, from touchdowns to yards to fu
 
 ## Projected Points
 The first step in this process was deciding what data I wanted to collect. My original thought detailed a process to mine player fantasy projection data from multiple sites (ESPN, Yahoo, NFL, etc.). The plan involved using projected touchdowns, yards, etc. to predict actual player season outcomes; however, this plan would not work for a few reasons. 
+
 1. These stats were just projections from analysts and did not really reflect season performance
 1. The projections simply assumed players would stay healthy and play a full season
 1. I had no insight about how these projections were generated and for all I knew, the data generation process could change year after year, drastically changing my results without my knowledge. 
 1. There was also not nearly enough data to properly train a model
+
 Therefore, I decided to instead use projection data for analytics purposes in order to better inform my draft choices and I would save Machine Learning for other inputs since it would be impractical in this scenario. I also decided to use the points per game metric instead of the total season points since injuries prediction will be detailed in a separate blog post. I ended up writing a scrap script to parse the ESPN projections data site (http://games.espn.com/ffl/tools/projections?display=alt) and was able to generate data for the top 300 or so players from 2015 and 2016. 
 2016 player projections:
 ```
