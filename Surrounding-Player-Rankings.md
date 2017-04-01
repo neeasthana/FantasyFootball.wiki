@@ -9,7 +9,18 @@ Julio Jones or Matt Ryan? Gronkowski or Brady? Bell or Big Ben?
 1. Should I use previous season ranking or preseason ranking (preseason may be biased since it uses the skills of surrounding players to define worth instead of actual performance)
 1. How do you rank specific positions relative to other who play that position?
 
-# Data Facts
+# Data and assumptions
+
+## Datasets used
+
+Profootballreference.com
+
+## Rankings collection
+
+Decided to use team statistics for rushing, passing, etc. instead of rankings of positions. This way is less biased and more absolute.
+I will subtract yds from each individual player to signify other player's contribution and not their own.
+
+# Hypothesis
 
 ## QB
 What makes a good QB:
