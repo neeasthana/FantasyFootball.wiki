@@ -46,3 +46,4 @@ What makes a good QB:
 - Bad QB: Low scoring games
 
 # Conclusion
+I will have a new blog post available for each position. 
